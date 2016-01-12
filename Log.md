@@ -16,7 +16,7 @@
 * Added Resources to Google Drive (divided by the four major roles). If you ever see a file that could be helpful to any role, put it there. 
 
 ## 12 January 2016
-*JP
-*Studied past years simulations
-*Implemented a mid-field skill
-*Implemented a strategy that dynamically switches one robot between a goalie and midfielder depending on the x position of the ball.
+* JP
+* Studied past years simulations
+* Implemented a mid-field skill
+* Implemented a strategy that dynamically switches one robot between a goalie and midfielder depending on the x position of the ball.
