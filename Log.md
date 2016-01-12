@@ -14,3 +14,9 @@
   * Ran command `sudo dd if=~/Desktop/ubuntu-15.04-robotics-odroid-xu4-20150911.img of=/dev/disk/by-label/ODROID bs=1M conv=fsync` which flashes the image to the micro-SD card. [Instructions](http://odroid.com/dokuwiki/doku.php?id=en:odroid_flashing_tools)
   * Ran `sync` command multiple times (as instructed in above guide)
 * Added Resources to Google Drive (divided by the four major roles). If you ever see a file that could be helpful to any role, put it there. 
+
+## 12 January 2016
+*JP
+*Studied past years simulations
+*Implemented a mid-field skill
+*Implemented a strategy that dynamically switches one robot between a goalie and midfielder depending on the x position of the ball.
