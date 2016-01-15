@@ -26,3 +26,4 @@
 * Flashed microSD cards with Ubuntu 14.04 with ROS and OpenCV
 * Wireless Adapter [Instructions](https://help.ubuntu.com/community/WifiDocs/WPAHowTo) [askUbuntu](http://askubuntu.com/questions/138472/how-do-i-connect-to-a-wpa-wifi-network-using-the-command-line)
 * [ODROID-SERVER] [Username: odroid, Password: odroid] [36:E6:6A:0E:97:B1] [192.168.1.26]
+* [ODROID] [Username: odroid, Password: odroid] [00:1E:06:30:19:3E] [192.168.1.25]
