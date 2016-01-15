@@ -38,3 +38,5 @@ sudo passwd
 passwd
 sudo passwd <USERNAME>
 ```
+* PZ
+* Finished design for base and center plate. Sent to ECEn shop for laser cutting.
