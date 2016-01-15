@@ -20,3 +20,8 @@
 * Studied past years simulations
 * Implemented a mid-field skill
 * Implemented a strategy that dynamically switches one robot between a goalie and midfielder depending on the x position of the ball.
+
+## 14-15 January 2016
+* CJ JR JP PZ
+* Flashed microSD cards with Ubuntu 14.04 with ROS and OpenCV
+* Wireless Adapter [Instructions](https://help.ubuntu.com/community/WifiDocs/WPAHowTo) [askUbuntu](http://askubuntu.com/questions/138472/how-do-i-connect-to-a-wpa-wifi-network-using-the-command-line)
