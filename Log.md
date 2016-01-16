@@ -48,3 +48,5 @@ sudo passwd <USERNAME>
 * Wired up a motor, RoboClaw, and oDroid
 * Got a motor spinning using VectorKrum python code. Now able to send commands to the motor via Python.
 * Both oDroids are now functional with Ubuntu 14 and WiFi adapters configured properly.
+* Made a clone of the VectorKrum GitHub repo on BAEMAX-1 at /home/odroid/Documents/VectorKrum
+ 
