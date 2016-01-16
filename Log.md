@@ -45,5 +45,6 @@ sudo passwd <USERNAME>
 ## 15-16 January 2016
 * CJ JR JP PZ
 
-* * Wired up a motor, RoboClaw, and oDroid
+* Wired up a motor, RoboClaw, and oDroid
 * Using VectorKrum code got a motor spinning.  Now able to send commands to the motor via Python.
+* Both oDroids are now functional with Ubuntu 14 and WiFi adapters configured properly.
