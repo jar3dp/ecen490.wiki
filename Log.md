@@ -25,7 +25,8 @@
 * CJ JR JP PZ
 * Flashed microSD cards with Ubuntu 14.04 with ROS and OpenCV
 * Wireless Adapter [Instructions](https://help.ubuntu.com/community/WifiDocs/WPAHowTo) [askUbuntu](http://askubuntu.com/questions/138472/how-do-i-connect-to-a-wpa-wifi-network-using-the-command-line)
-* [BAEMAX-1] [Username: odroid, Password: minty] [36:E6:6A:0E:97:B1] [192.168.1.26]
+* [BAEMAX-1] [Username: odroid, Password: minty] [C2:22:09:F2:5F:E8/60:E3:27:0F:75:6B] [192.168.1.12/35]
+* [BAEMAX-2] [Username: odroid, Password: minty] [] []
 * [Change hostname](http://askubuntu.com/questions/9540/how-do-i-change-the-computer-name#comment9673_9540)
 * [Change password](http://askubuntu.com/questions/423942/change-password-on-root-user-and-user-account)
 ```
