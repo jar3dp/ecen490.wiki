@@ -55,8 +55,14 @@ sudo passwd <USERNAME>
 * Wired up another motor. Two motors are now controllable via software both through the same RoboClaw
 * Got the encoders working. We can now read from our motor encoders.
 * Discovered that one of our encoders is bad. It has been labeled with a sticky note.
+* PZ
+  * Drilled holes to mount motors. Variations in width between holes on motor mounts rendered it unusable :(
 
 ## 21 January 2016
 * CJ JR JP PZ
 * Installed OpenCV and ROS Indigo on the desktop. 
+
+## 22 January 2016
+* PZ
+  * Redesigned base to include holes on laser cutter design. Submitted for cutting
  
