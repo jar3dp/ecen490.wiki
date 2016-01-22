@@ -61,6 +61,8 @@ sudo passwd <USERNAME>
 ## 21 January 2016
 * CJ JR JP PZ
 * Installed OpenCV and ROS Indigo on the desktop. 
+* PZ
+  * Tried to fix base using epoxy. Failed miserably.
 
 ## 22 January 2016
 * PZ
