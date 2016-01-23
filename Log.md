@@ -70,6 +70,6 @@ sudo passwd <USERNAME>
 
 ## 23 January 2016
 * JP, JR
-* Installed ROS on the two Odroid board and on the desktop machine.
+* Installed ROS on the two Odroid boards and on the desktop machine.
 * Established network communication via ROS to an Odroid board from our master desktop ROS node.
 * Ability to send commands from the Master ROS node to the Odroids nodes is now present.
