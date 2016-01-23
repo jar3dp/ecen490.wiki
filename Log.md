@@ -67,4 +67,9 @@ sudo passwd <USERNAME>
 ## 22 January 2016
 * PZ
   * Redesigned base to include holes on laser cutter design. Submitted for cutting
- 
+
+## 23 January 2016
+* JP, JR
+* Installed ROS on the two Odroid board and on the desktop machine.
+* Established network communication via ROS to an Odroid board from our master desktop ROS node.
+* Ability to send commands from the Master ROS node to the Odroids nodes is now present.
