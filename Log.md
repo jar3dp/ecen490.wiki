@@ -73,3 +73,4 @@ sudo passwd <USERNAME>
 * Installed ROS on the two Odroid boards and on the desktop machine.
 * Established network communication via ROS to an Odroid board from our master desktop ROS node.
 * Ability to send commands from the Master ROS node to the Odroids nodes is now present.
+* Scriptception has been accomplished.  Ability to run terminal commands on Odroid boards via ROS on the Master node is now possible.
