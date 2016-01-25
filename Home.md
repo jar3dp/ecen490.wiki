@@ -1,2 +1,4 @@
 ##Team BaeMax
-Welcome to the ecen490 wiki!
+
+#### Documents
+* [Functional Specification Document](https://docs.google.com/document/d/1LkYOSHpJl79PbFZNml6FOYEmHECNdhAbikN9GuifGdk/edit?usp=sharing)
