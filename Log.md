@@ -67,6 +67,7 @@ sudo passwd <USERNAME>
 ## 22 January 2016
 * PZ
   * Redesigned base to include holes on laser cutter design. Submitted for cutting
+  * Finished assembling robot base with motors/roboclaws
 
 ## 23 January 2016
 * JP, JR
