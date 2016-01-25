@@ -2,3 +2,7 @@
 
 #### Documents
 * [Functional Specification Document](https://docs.google.com/document/d/1LkYOSHpJl79PbFZNml6FOYEmHECNdhAbikN9GuifGdk/edit?usp=sharing)
+
+#### Design Files
+* [Robot base](https://drive.google.com/open?id=0Byiv9d2uLqTORkQtNlc2VEV5U2M)
+* [Robot mid section](https://drive.google.com/open?id=0Byiv9d2uLqTOY280dDZBOUJtYzg)
