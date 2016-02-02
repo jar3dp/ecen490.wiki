@@ -75,3 +75,7 @@ sudo passwd <USERNAME>
 * Established network communication via ROS to an Odroid board from our master desktop ROS node.
 * Ability to send commands from the Master ROS node to the Odroids nodes is now present.
 * Scriptception has been accomplished.  Ability to run terminal commands on Odroid boards via ROS on the Master node is now possible.
+
+## 2 February 2016
+* PZ
+  * Finished battery board! Robot is now untethered and moving freely.
