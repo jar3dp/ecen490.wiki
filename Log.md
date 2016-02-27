@@ -79,3 +79,22 @@ sudo passwd <USERNAME>
 ## 2 February 2016
 * PZ
   * Finished battery board! Robot is now untethered and moving freely.
+
+## February 2016
+`mkfifo imagefifo`
+`pip install pyzmq`
+`g++ -o output src/*.cpp -lpthread `pkg-config opencv --cflags --libs` -lzmq`
+
+```
+git clone --depth=1 https://github.com/imatix/zguide.git
+cd zguide/examples
+make && ./build && ./build all
+git clone https://github.com/zeromq/libzmq
+./autogen.sh && ./configure && make -j 4
+cd usr/lib/local/include
+git clone https://github.com/zeromq/cppzmq.git\
+sudo nano zmq.hpp
+```
+
+
+
