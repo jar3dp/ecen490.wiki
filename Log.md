@@ -81,9 +81,15 @@ sudo passwd <USERNAME>
   * Finished battery board! Robot is now untethered and moving freely.
 
 ## February 2016
-`mkfifo imagefifo`
-`pip install pyzmq`
-`g++ -o output src/*.cpp -lpthread `pkg-config opencv --cflags --libs` -lzmq`
+```
+mkfifo imagefifo`
+g++ -o output src/*.cpp -lpthread `pkg-config opencv --cflags --libs` -lzmq
+./output
+```
+
+```
+pip install pyzmq
+```
 
 ```
 git clone --depth=1 https://github.com/imatix/zguide.git
