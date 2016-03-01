@@ -76,11 +76,13 @@ sudo passwd <USERNAME>
 * Ability to send commands from the Master ROS node to the Odroids nodes is now present.
 * Scriptception has been accomplished.  Ability to run terminal commands on Odroid boards via ROS on the Master node is now possible.
 
-## 2 February 2016
+## February 2016
 * PZ
   * Finished battery board! Robot is now untethered and moving freely.
-
-## February 2016
+  * Rewired boards for lower profile and better space usage
+  * Designed and installed front plate (concave) for competition
+  * Designed shell for 3D printing. Sending to shop soon
+  * Investigated kicker options
 ```
 mkfifo imagefifo`
 g++ -o output src/*.cpp -lpthread `pkg-config opencv --cflags --libs` -lzmq
